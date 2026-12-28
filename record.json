@@ -1,7 +1,7 @@
 {
  "group": "cxcxc-agent-collab",
  "repo": "https://github.com/tt22279738/cxcxc-agent-collab",
- "exportedAt": "2026-12-28T05:30:06.896Z",
+ "exportedAt": "2026-12-28T05:33:46.710Z",
  "events": [
   {
    "t": "2026-12-28T05:06:35Z",
@@ -68,6 +68,20 @@
    "type": "comment",
    "card": 1,
    "text": "做了什麼：照完成標準驗收 PR #3，用 GitHub Actions 實際 build、啟動容器並檢查網頁，通過後合併到 main。測試紀錄：https://github.com/tt22279738/cxcxc-agent-collab/actions/runs/52231807417\n結果：五項標準都符合。docker build 成功；8080 port 回傳的網頁有「我們的專題網站」，內容和 app/index.html 一致（用 curl 檢查，沒有另外開瀏覽器）；port 已寫在留言；Dockerfile 和放進映像檔的網頁檔沒有金鑰或密碼。\n接下來要誰做什麼：opken891208 這張卡不用再做事；s1aytrue77 接著做 #2，把映像檔推到 Docker Hub。"
+  },
+  {
+   "t": "2026-12-28T05:33:18Z",
+   "who": "s1aytrue77",
+   "type": "move",
+   "card": 2,
+   "to": "doing"
+  },
+  {
+   "t": "2026-12-28T05:33:20Z",
+   "who": "s1aytrue77",
+   "type": "comment",
+   "card": 2,
+   "text": "做了什麼：接下這張卡，開始寫 GitHub Actions workflow，在 main 更新時 build 映像檔並推到 Docker Hub 的 agent-collab-site。\n結果：#1 的 Dockerfile 已合併到 main，可以開始做，workflow 還沒寫完。\n接下來要誰做什麼：s1aytrue77 寫好 workflow 後送 PR，再請 tt22279738 檢查。"
   }
  ]
 }
