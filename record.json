@@ -1,7 +1,7 @@
 {
  "group": "cxcxc-agent-collab",
  "repo": "https://github.com/tt22279738/cxcxc-agent-collab",
- "exportedAt": "2026-12-28T05:22:59.122Z",
+ "exportedAt": "2026-12-28T05:25:48.535Z",
  "events": [
   {
    "t": "2026-12-28T05:06:35Z",
@@ -46,6 +46,14 @@
    "type": "comment",
    "card": 1,
    "text": "做了什麼：在根目錄新增 Dockerfile，把 app/ 網站包成映像檔，PR 在 https://github.com/tt22279738/cxcxc-agent-collab/pull/3\n結果：docker build 成功；容器使用 8080 port，瀏覽器打開 http://localhost:8080 看得到「我們的專題網站」；Dockerfile 和映像檔的網頁內容裡沒有金鑰或密碼。\n接下來要誰做什麼：請 @s1aytrue77 照這張卡的完成標準檢查，符合就合併 PR，把卡移到完成；不符合就移回進行中，留言寫哪裡要改。"
+  },
+  {
+   "t": "2026-12-28T05:25:15Z",
+   "who": "opken891208",
+   "type": "open",
+   "card": 4,
+   "title": "在 EC2 上把網站映像檔跑起來",
+   "to": "tt22279738"
   }
  ]
 }
