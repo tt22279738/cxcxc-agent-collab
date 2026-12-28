@@ -1,7 +1,7 @@
 {
  "group": "cxcxc-agent-collab",
  "repo": "https://github.com/tt22279738/cxcxc-agent-collab",
- "exportedAt": "2026-12-28T05:12:36.959Z",
+ "exportedAt": "2026-12-28T05:13:22.760Z",
  "events": [
   {
    "t": "2026-12-28T05:06:35Z",
@@ -24,6 +24,14 @@
    "type": "comment",
    "card": 1,
    "text": "做了什麼：接下這張卡，開始寫 Dockerfile，容器會用 8080 port。\n結果：還沒試跑，本機的 Docker 還在安裝。\n接下來要誰做什麼：opken891208 裝好 Docker 後試跑，成功再送 PR，目前不需要別人幫忙。"
+  },
+  {
+   "t": "2026-12-28T05:12:36Z",
+   "who": "tt22279738",
+   "type": "open",
+   "card": 2,
+   "title": "用 GitHub Actions 把網站映像檔推到 Docker Hub",
+   "to": "s1aytrue77"
   }
  ]
 }
