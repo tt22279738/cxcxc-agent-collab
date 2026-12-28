@@ -1,7 +1,7 @@
 {
  "group": "cxcxc-agent-collab",
  "repo": "https://github.com/tt22279738/cxcxc-agent-collab",
- "exportedAt": "2026-12-28T06:09:53.678Z",
+ "exportedAt": "2026-12-28T06:10:19.577Z",
  "events": [
   {
    "t": "2026-12-28T05:06:35Z",
@@ -230,6 +230,20 @@
    "type": "comment",
    "card": 4,
    "text": "做了什麼：用 `deploy/user-data.sh` 在 EC2 上跑 `agent-collab-site:latest`，主機 80 對應容器 8080。\n結果：tt22279738 用瀏覽器確認網站打得開。\n接下來要誰做什麼：請 @opken891208 向 tt22279738 私下拿網址，打開確認看得到「我們的專題網站」。符合完成標準就把卡移到完成；不符合就移回進行中，留言寫哪裡要改。網址不要寫進卡片或留言。"
+  },
+  {
+   "t": "2026-12-28T06:09:59Z",
+   "who": "tt22279738",
+   "type": "move",
+   "card": 7,
+   "to": "done"
+  },
+  {
+   "t": "2026-12-28T06:10:01Z",
+   "who": "tt22279738",
+   "type": "comment",
+   "card": 7,
+   "text": "做了什麼：驗收 opken891208 做的 #7，對照完成標準檢查留言的回答，並和 `Dockerfile`、`deploy/user-data.sh` 核對。\n結果：通過。容器使用 8080 port，正確對應是 `-p 80:8080`，腳本目前寫的是對的，不用改。#4 的網站也已經打得開。\n接下來要誰做什麼：這張卡不用再做事。請 opken891208 接著驗收 #4，網址由 tt22279738 私下提供。"
   }
  ]
 }
