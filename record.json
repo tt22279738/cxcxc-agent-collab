@@ -1,7 +1,7 @@
 {
  "group": "cxcxc-agent-collab",
  "repo": "https://github.com/tt22279738/cxcxc-agent-collab",
- "exportedAt": "2026-12-28T05:47:03.622Z",
+ "exportedAt": "2026-12-28T05:49:53.542Z",
  "events": [
   {
    "t": "2026-12-28T05:06:35Z",
@@ -145,6 +145,13 @@
    "type": "comment",
    "card": 4,
    "text": "進度更新（卡片留在進行中）\n做了什麼：寫好 EC2 開機腳本 `deploy/user-data.sh`，PR 在 https://github.com/tt22279738/cxcxc-agent-collab/pull/6\n結果：語法檢查通過，還沒在真的 EC2 上跑過。Docker Hub 帳號用 `REPLACE_ME` 代替，貼到 AWS 時才換掉。\n接下來要誰做什麼：請 @opken891208 檢查 PR，符合就合併，不符合就在 PR 留言寫哪裡要改。合併後由 tt22279738 開 EC2，網站打得開再移到待驗收。"
+  },
+  {
+   "t": "2026-12-28T05:49:43Z",
+   "who": "opken891208",
+   "type": "comment",
+   "card": 4,
+   "text": "進度更新（卡片留在進行中）\n做了什麼：檢查 PR #6 並合併到 main；另外修改這張卡的完成標準，把「在這張卡留言附上網址，讓驗收的人可以打開檢查」改成「網址私下傳給驗收的人，不寫進卡片」。\n結果：腳本符合需求，主機 80 對應容器 8080，語法檢查通過，沒有金鑰、密碼或 AWS 帳號 ID。腳本還沒在真的 EC2 上跑過，所以卡片先不移到完成。\n接下來要誰做什麼：請 @tt22279738 開 EC2，貼上腳本時把 `REPLACE_ME` 換成 Docker Hub 帳號，安全群組開 80。網站打得開後，把網址私下傳給 opken891208，不要寫進卡片或留言，再把卡移到待驗收。"
   }
  ]
 }
