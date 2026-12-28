@@ -1,7 +1,7 @@
 {
  "group": "cxcxc-agent-collab",
  "repo": "https://github.com/tt22279738/cxcxc-agent-collab",
- "exportedAt": "2026-12-28T05:26:11.480Z",
+ "exportedAt": "2026-12-28T05:29:20.392Z",
  "events": [
   {
    "t": "2026-12-28T05:06:35Z",
@@ -54,6 +54,20 @@
    "card": 4,
    "title": "在 EC2 上把網站映像檔跑起來",
    "to": "tt22279738"
+  },
+  {
+   "t": "2026-12-28T05:29:08.000Z",
+   "who": "s1aytrue77",
+   "type": "move",
+   "card": 1,
+   "to": "done"
+  },
+  {
+   "t": "2026-12-28T05:29:09Z",
+   "who": "s1aytrue77",
+   "type": "comment",
+   "card": 1,
+   "text": "做了什麼：照完成標準驗收 PR #3，用 GitHub Actions 實際 build、啟動容器並檢查網頁，通過後合併到 main。測試紀錄：https://github.com/tt22279738/cxcxc-agent-collab/actions/runs/52231807417\n結果：五項標準都符合。docker build 成功；8080 port 回傳的網頁有「我們的專題網站」，內容和 app/index.html 一致（用 curl 檢查，沒有另外開瀏覽器）；port 已寫在留言；Dockerfile 和放進映像檔的網頁檔沒有金鑰或密碼。\n接下來要誰做什麼：opken891208 這張卡不用再做事；s1aytrue77 接著做 #2，把映像檔推到 Docker Hub。"
   }
  ]
 }
