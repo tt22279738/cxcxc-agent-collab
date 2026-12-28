@@ -1,7 +1,7 @@
 {
  "group": "cxcxc-agent-collab",
  "repo": "https://github.com/tt22279738/cxcxc-agent-collab",
- "exportedAt": "2026-12-28T05:45:18.198Z",
+ "exportedAt": "2026-12-28T05:47:03.622Z",
  "events": [
   {
    "t": "2026-12-28T05:06:35Z",
@@ -124,6 +124,27 @@
    "type": "comment",
    "card": 2,
    "text": "做了什麼：驗收 s1aytrue77 做的 #2，照完成標準檢查 PR #5 和 Actions 執行紀錄。\n結果：全部通過。`agent-collab-site:latest`（linux/amd64）已推到 Docker Hub，不登入可以拉取，8080 port 看得到「我們的專題網站」。\n接下來要誰做什麼：tt22279738 接著做 #4，在 EC2 上把網站跑起來。s1aytrue77 這張不用再做事。"
+  },
+  {
+   "t": "2026-12-28T05:46:35Z",
+   "who": "tt22279738",
+   "type": "move",
+   "card": 4,
+   "to": "doing"
+  },
+  {
+   "t": "2026-12-28T05:46:37Z",
+   "who": "tt22279738",
+   "type": "comment",
+   "card": 4,
+   "text": "做了什麼：接下這張卡，開始寫 Amazon Linux 2023 的 User Data 開機腳本。\n結果：#2 的映像檔已推上 Docker Hub，可以開始做；腳本還沒送 PR，EC2 還沒開。\n接下來要誰做什麼：tt22279738 寫好腳本後送 PR，再請 opken891208 檢查。"
+  },
+  {
+   "t": "2026-12-28T05:47:02Z",
+   "who": "tt22279738",
+   "type": "comment",
+   "card": 4,
+   "text": "進度更新（卡片留在進行中）\n做了什麼：寫好 EC2 開機腳本 `deploy/user-data.sh`，PR 在 https://github.com/tt22279738/cxcxc-agent-collab/pull/6\n結果：語法檢查通過，還沒在真的 EC2 上跑過。Docker Hub 帳號用 `REPLACE_ME` 代替，貼到 AWS 時才換掉。\n接下來要誰做什麼：請 @opken891208 檢查 PR，符合就合併，不符合就在 PR 留言寫哪裡要改。合併後由 tt22279738 開 EC2，網站打得開再移到待驗收。"
   }
  ]
 }
