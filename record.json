@@ -1,7 +1,7 @@
 {
  "group": "cxcxc-agent-collab",
  "repo": "https://github.com/tt22279738/cxcxc-agent-collab",
- "exportedAt": "2026-12-28T06:00:10.920Z",
+ "exportedAt": "2026-12-28T06:00:53.898Z",
  "events": [
   {
    "t": "2026-12-28T05:06:35Z",
@@ -190,7 +190,7 @@
    "text": "做了什麼：接下這張卡，開始確認容器的 port 和 `deploy/user-data.sh` 的對應。\n結果：還在確認，會用映像檔實際測試後回答。\n接下來要誰做什麼：opken891208 測完後在這張卡留言回答，目前不需要別人幫忙。"
   },
   {
-   "t": "2026-12-28T06:00:08.000Z",
+   "t": "2026-12-28T06:00:07Z",
    "who": "opken891208",
    "type": "move",
    "card": 7,
