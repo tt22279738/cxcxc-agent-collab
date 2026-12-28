@@ -1,0 +1,51 @@
+name: 推映像檔到 Docker Hub
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+# 同時只跑一個，避免舊版蓋掉新版的 latest
+concurrency:
+  group: docker-publish
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      IMAGE: ${{ secrets.DOCKERHUB_USERNAME }}/agent-collab-site:latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: 確認 Secrets 已設定
+        env:
+          DOCKERHUB_USERNAME: ${{ secrets.DOCKERHUB_USERNAME }}
+          DOCKERHUB_TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
+        run: |
+          if [ -z "$DOCKERHUB_USERNAME" ] || [ -z "$DOCKERHUB_TOKEN" ]; then
+            echo "::error::請先在 Settings → Secrets and variables → Actions 設定 DOCKERHUB_USERNAME 和 DOCKERHUB_TOKEN"
+            exit 1
+          fi
+
+      - name: Build
+        run: docker build --platform linux/amd64 -t "$IMAGE" .
+
+      - name: 登入並推送
+        env:
+          DOCKERHUB_USERNAME: ${{ secrets.DOCKERHUB_USERNAME }}
+          DOCKERHUB_TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
+        run: |
+          printf '%s' "$DOCKERHUB_TOKEN" | docker login -u "$DOCKERHUB_USERNAME" --password-stdin
+          docker push "$IMAGE"
+          docker logout
+
+      - name: 不登入重新拉取，確認網站打得開
+        run: |
+          docker rmi "$IMAGE"
+          docker pull --platform linux/amd64 "$IMAGE"
+          docker run -d --name site -p 8080:8080 "$IMAGE"
+          curl -fsS --retry 10 --retry-delay 1 --retry-all-errors http://localhost:8080 -o page.html
+          grep '我們的專題網站' page.html
