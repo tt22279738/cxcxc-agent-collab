@@ -1,7 +1,7 @@
 {
  "group": "cxcxc-agent-collab",
  "repo": "https://github.com/tt22279738/cxcxc-agent-collab",
- "exportedAt": "2026-12-28T05:36:42.688Z",
+ "exportedAt": "2026-12-28T05:45:18.198Z",
  "events": [
   {
    "t": "2026-12-28T05:06:35Z",
@@ -96,6 +96,34 @@
    "type": "comment",
    "card": 2,
    "text": "做了什麼：新增 GitHub Actions workflow，main 更新時 build linux/amd64 映像檔，推到 Docker Hub 的 agent-collab-site:latest，再不登入重新拉取，確認網站打得開。PR 在 https://github.com/tt22279738/cxcxc-agent-collab/pull/5\n結果：workflow 已寫好，YAML 語法檢查通過；build 和推送要合併到 main 後才會第一次執行，所以還沒實際測過，Docker Hub 上也還沒有映像檔。Secrets 目前只看得到 DOCKERHUB_USERNAME，還沒有 DOCKERHUB_TOKEN，要設好才能合併，不然 workflow 會失敗。 容器使用 8080 port。\n接下來要誰做什麼：請 @tt22279738 確認 DOCKERHUB_TOKEN 已設好，再檢查並合併 PR；合併後等 Actions 跑完，確認 Docker Hub 的映像檔是 Public，符合完成標準再把卡移到完成。另外請決定一件事：完成標準要留言寫完整映像檔名稱（帳號/名稱:tag），又要求帳號不寫進留言，兩項衝突，所以目前只寫 agent-collab-site:latest。可以公開帳號的話請回覆，由 s1aytrue77 補上。"
+  },
+  {
+   "t": "2026-12-28T05:40:00Z",
+   "who": "s1aytrue77",
+   "type": "comment",
+   "card": 2,
+   "text": "進度更新：PR #5 合併後，workflow 已執行成功。\n結果：agent-collab-site:latest（linux/amd64）已推到 Docker Hub；不登入可以拉取，8080 port 看得到「我們的專題網站」。兩個 Secrets 都已設好，前一則留言提到缺 token 的問題已解決。\n紀錄：https://github.com/tt22279738/cxcxc-agent-collab/actions/runs/52232879723\n接下來要誰做什麼：請 @tt22279738 決定完整映像檔名稱要不要公開帳號，確認符合完成標準後，把卡移到完成，就可以接著做 #4。"
+  },
+  {
+   "t": "2026-12-28T05:44:09Z",
+   "who": "tt22279738",
+   "type": "comment",
+   "card": 2,
+   "text": "驗收進度（卡片先留在待驗收，還沒移到完成）\n做了什麼：照完成標準檢查 PR #5 和合併後的 Actions 執行紀錄。\n結果：映像檔名稱不用寫 Docker Hub 帳號，留言維持 `agent-collab-site:latest`、port 8080 就可以。原本的完成標準自相矛盾，是我開卡時寫錯，以這則留言為準。其餘標準都已通過：workflow 執行成功、`latest` 是 linux/amd64、不登入可以拉取、8080 看得到「我們的專題網站」、金鑰只放在 Secrets。\n紀錄：https://github.com/tt22279738/cxcxc-agent-collab/actions/runs/52232879723\n接下來要誰做什麼：@s1aytrue77 不用再補東西。由 tt22279738 確認後，把卡移到完成。"
+  },
+  {
+   "t": "2026-12-28T05:44:28Z",
+   "who": "tt22279738",
+   "type": "move",
+   "card": 2,
+   "to": "done"
+  },
+  {
+   "t": "2026-12-28T05:44:30Z",
+   "who": "tt22279738",
+   "type": "comment",
+   "card": 2,
+   "text": "做了什麼：驗收 s1aytrue77 做的 #2，照完成標準檢查 PR #5 和 Actions 執行紀錄。\n結果：全部通過。`agent-collab-site:latest`（linux/amd64）已推到 Docker Hub，不登入可以拉取，8080 port 看得到「我們的專題網站」。\n接下來要誰做什麼：tt22279738 接著做 #4，在 EC2 上把網站跑起來。s1aytrue77 這張不用再做事。"
   }
  ]
 }
