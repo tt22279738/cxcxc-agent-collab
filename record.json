@@ -1,6 +1,15 @@
 {
  "group": "cxcxc-agent-collab",
  "repo": "https://github.com/tt22279738/cxcxc-agent-collab",
- "exportedAt": "2026-12-28T04:28:02.624Z",
- "events": []
+ "exportedAt": "2026-12-28T05:07:14.031Z",
+ "events": [
+  {
+   "t": "2026-12-28T05:06:35Z",
+   "who": "s1aytrue77",
+   "type": "open",
+   "card": 1,
+   "title": "寫 Dockerfile，把 app/ 網站包成映像檔",
+   "to": "opken891208"
+  }
+ ]
 }
